@@ -3,7 +3,6 @@
 
 
 
-
 loto <- loto_raw |>
   mutate(
     date_de_tirage = lubridate::dmy(date_de_tirage), # conversion en format date
